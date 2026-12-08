@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>提示词库 · 9段式人像</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC",sans-serif;background:linear-gradient(160deg,#dfe6ec,#c3ced8 55%,#aebccb);color:#33414f;min-height:100vh}
+header{padding:28px 20px 8px;text-align:center}h1{margin:0;font-size:30px;letter-spacing:.2em;color:#3d4f61}
+.sub{color:#6b7d8f;margin-top:6px}
+main{max-width:980px;margin:16px auto 40px;padding:0 16px;display:grid;grid-template-columns:1fr 340px;gap:16px}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+.card{background:rgba(255,255,255,.55);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.7);border-radius:20px;padding:18px;box-shadow:0 12px 32px rgba(70,90,110,.18)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+button{border:1px solid #9fb0c0;background:rgba(255,255,255,.65);color:#3d4f61;border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px}
+button.on{background:#8295a5;color:#fff;border-color:#8295a5}
+h3{margin:14px 0 8px;font-size:15px;color:#54687c}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.bar{display:flex;gap:10px;margin-top:18px}
+.bar button{flex:1;padding:12px;font-size:15px}
+#confirm{background:#8295a5;color:#fff}
+pre{white-space:pre-wrap;word-break:break-word;background:rgba(255,255,255,.6);border-radius:14px;padding:12px;min-height:120px;font-size:13px;line-height:1.7}
+</style></head><body>
+<header><h1>提示词库</h1><div class="sub">9段式人像 · 点选拼装 · 中英文一键复制</div></header>
+<main>
+<section class="card"><div class="tabs" id="tabs"></div><div id="panel"></div>
+<div class="bar"><button id="confirm">确认本段</button><button id="next">下一段</button></div></section>
+<aside class="card"><h3>中文9段</h3><pre id="zh"></pre><button onclick="copy('zh')">复制中文</button>
+<h3>英文版（喂 FLUX）</h3><pre id="en"></pre><button onclick="copy('en')">复制英文</button></aside>
+</main>
+<script>
+const DATA={
+"人物":{"人设":[["20岁亚洲年轻女性","a 20-year-old East Asian woman"],["清冷仙侠女修","a serene xianxia swordswoman"],["复古港风女子","a retro Hong Kong style woman"]],"景别":[["全身照","full-body shot"],["上半身中景","half-body shot"]],"气质":[["清新自然","fresh and natural"],["温柔知性","gentle and elegant"],["英气利落","sharp and confident"]]},
+"面容":{"脸型":[["瓜子脸","oval face"],["鹅蛋脸","egg-shaped face"],["圆脸","round face"]],"眼睛":[["圆眼有神，双眼对称","bright round symmetric eyes"],["丹凤眼","almond phoenix eyes"]],"皮肤":[["白皙透亮水光肌","fair luminous skin"],["自然健康肤色","natural healthy skin"]]},
+"妆容":{"风格":[["清透淡妆","clean natural makeup"],["裸粉唇妆","nude pink lips"],["复古红唇","retro red lips"]]},
+"身材":{"体态":[["匀称挺拔","slim upright posture"],["曲线自然","natural curves"]]},
+"装饰":{"发型":[["黑色长直发","long straight black hair"],["短发波波头","short bob haircut"],["高马尾","high ponytail"]],"配饰":[["银质锁骨链","silver necklace"],["珍珠耳钉","pearl earrings"],["无配饰","no accessories"]]},
+"动作":{"姿势":[["正面站立双手自然下垂","standing facing camera, arms relaxed"],["一手撩发","one hand brushing her hair"],["回眸浅笑","looking back with a soft smile"]]},
+"服装":{"整套":[["唐风齐胸襦裙","Tang dynasty ruqun dress"],["旗袍","cheongsam dress"],["白色连衣裙","white dress"],["西装套装","tailored suit"]],"鞋履":[["白色平底鞋","white flat shoes"],["黑色高跟鞋","black high heels"],["云头锦履","embroidered traditional shoes"]]},
+"环境":{"场景":[["牡丹园","peony garden"],["江南水乡","Jiangnan water town"],["现代咖啡馆","modern cafe"],["海边日落","seaside at sunset"]]},
+"摄像":{"光线":[["午后柔光","soft afternoon light"],["窗边自然光","window daylight"],["电影感打光","cinematic lighting"]],"画质":[["8K超高清，背景虚化","8K, shallow depth of field"],["胶片质感","film photography look"]]}
+};
+const secs=Object.keys(DATA);let cur=0;const sel={};
+const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+function render(){
+ tabs.innerHTML=secs.map((s,i)=>`<button class="${i===cur?'on':''}" onclick="cur=${i};render()">${i+1} ${s}</button>`).join('');
+ const sec=secs[cur];let h='';
+ for(const g in DATA[sec]){h+=`<h3>${g}</h3><div class="opts">`+DATA[sec][g].map(([zh,en])=>{
+  const on=sel[sec]&&sel[sec][g]&&sel[sec][g][0]===zh;
+  return `<button class="${on?'on':''}" onclick="pick('${sec}','${g}','${zh}','${en}')">${zh}</button>`}).join('')+'</div>'}
+ panel.innerHTML=h;preview();
+}
+function pick(sec,g,zh,en){sel[sec]=sel[sec]||{};sel[sec][g]=[zh,en];render()}
+function preview(){
+ let zh=[],en=[];
+ for(const sec of secs){if(!sel[sec])continue;const v=Object.values(sel[sec]);if(!v.length)continue;
+  zh.push(sec+'：'+v.map(x=>x[0]).join('，'));en.push(v.map(x=>x[1]).join(', '))}
+ document.getElementById('zh').textContent=zh.join('\n');
+ document.getElementById('en').textContent=en.length?('A photorealistic portrait photograph. '+en.join(', ')+'.'):''}
+function copy(id){navigator.clipboard.writeText(document.getElementById(id).textContent)}
+document.getElementById('confirm').onclick=()=>{if(cur<8){cur++;render()}};
+document.getElementById('next').onclick=()=>{if(cur<8){cur++;render()}};
+render();
+</script></body></html>
