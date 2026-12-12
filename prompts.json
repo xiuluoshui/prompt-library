@@ -1,0 +1,1983 @@
+{
+ "segments": [
+  {
+   "id": "person",
+   "name": "人物",
+   "hint": "先定人设、景别和气质",
+   "groups": [
+    {
+     "id": "persona",
+     "name": "人设",
+     "options": [
+      {
+       "label": "清纯邻家少女",
+       "zh": "清纯邻家少女",
+       "en": "a pure girl-next-door young woman"
+      },
+      {
+       "label": "清冷仙侠女修",
+       "zh": "清冷仙侠女修",
+       "en": "a serene xianxia swordswoman cultivator"
+      },
+      {
+       "label": "温婉江南女子",
+       "zh": "温婉江南女子",
+       "en": "a gentle Jiangnan-style young woman"
+      },
+      {
+       "label": "都市时尚女性",
+       "zh": "都市时尚女性",
+       "en": "a fashionable urban woman"
+      },
+      {
+       "label": "港风明艳佳人",
+       "zh": "港风明艳佳人",
+       "en": "a glamorous retro Hong Kong style beauty"
+      },
+      {
+       "label": "法式优雅女性",
+       "zh": "法式优雅女性",
+       "en": "an elegant French-style woman"
+      },
+      {
+       "label": "森系文艺少女",
+       "zh": "森系文艺少女",
+       "en": "a forest-style artistic girl"
+      },
+      {
+       "label": "英伦学院女生",
+       "zh": "英伦学院女生",
+       "en": "a British academy-style schoolgirl"
+      },
+      {
+       "label": "赛博机能少女",
+       "zh": "赛博机能少女",
+       "en": "a cyberpunk techwear girl"
+      },
+      {
+       "label": "江湖侠女",
+       "zh": "江湖侠女",
+       "en": "a wuxia heroine"
+      },
+      {
+       "label": "宫廷贵女",
+       "zh": "宫廷贵女",
+       "en": "a noble palace lady"
+      },
+      {
+       "label": "舞台舞者",
+       "zh": "舞台舞者",
+       "en": "a stage dancer"
+      }
+     ]
+    },
+    {
+     "id": "shot",
+     "name": "景别构图",
+     "options": [
+      {
+       "label": "全身垂直站立照",
+       "zh": "全身垂直站立照",
+       "en": "full-body vertical standing shot, head to feet in frame"
+      },
+      {
+       "label": "全身照",
+       "zh": "全身照",
+       "en": "full-body shot"
+      },
+      {
+       "label": "七分身",
+       "zh": "七分身",
+       "en": "three-quarter body shot"
+      },
+      {
+       "label": "上半身中景",
+       "zh": "上半身中景",
+       "en": "half-body medium shot"
+      },
+      {
+       "label": "近景半身",
+       "zh": "近景半身",
+       "en": "close half-body portrait"
+      }
+     ]
+    },
+    {
+     "id": "temperament",
+     "name": "气质",
+     "options": [
+      {
+       "label": "清冷疏离",
+       "zh": "清冷疏离",
+       "en": "cool and aloof temperament"
+      },
+      {
+       "label": "温柔甜美",
+       "zh": "温柔甜美",
+       "en": "gentle and sweet temperament"
+      },
+      {
+       "label": "英气飒爽",
+       "zh": "英气飒爽",
+       "en": "heroic and dashing temperament"
+      },
+      {
+       "label": "明艳动人",
+       "zh": "明艳动人",
+       "en": "radiant and captivating temperament"
+      },
+      {
+       "label": "文艺安静",
+       "zh": "文艺安静",
+       "en": "quiet artistic temperament"
+      },
+      {
+       "label": "元气活泼",
+       "zh": "元气活泼",
+       "en": "energetic and lively temperament"
+      },
+      {
+       "label": "高贵冷艳",
+       "zh": "高贵冷艳",
+       "en": "noble and coldly elegant temperament"
+      },
+      {
+       "label": "慵懒随性",
+       "zh": "慵懒随性",
+       "en": "lazy and relaxed temperament"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "face",
+   "name": "面容",
+   "hint": "脸型、眼睛、皮肤与神态",
+   "groups": [
+    {
+     "id": "faceShape",
+     "name": "脸型",
+     "options": [
+      {
+       "label": "鹅蛋脸",
+       "zh": "鹅蛋脸",
+       "en": "oval egg-shaped face"
+      },
+      {
+       "label": "瓜子脸",
+       "zh": "瓜子脸",
+       "en": "slim oval face"
+      },
+      {
+       "label": "圆脸",
+       "zh": "圆脸",
+       "en": "round face"
+      },
+      {
+       "label": "心形脸",
+       "zh": "心形脸",
+       "en": "heart-shaped face"
+      },
+      {
+       "label": "小方脸",
+       "zh": "小方脸",
+       "en": "small square face"
+      },
+      {
+       "label": "长脸",
+       "zh": "长脸",
+       "en": "long face"
+      }
+     ]
+    },
+    {
+     "id": "eyes",
+     "name": "眼睛",
+     "options": [
+      {
+       "label": "清澈圆眼",
+       "zh": "清澈圆眼",
+       "en": "clear round eyes, symmetric"
+      },
+      {
+       "label": "桃花眼",
+       "zh": "桃花眼",
+       "en": "peach-blossom eyes"
+      },
+      {
+       "label": "丹凤眼",
+       "zh": "丹凤眼",
+       "en": "almond phoenix eyes"
+      },
+      {
+       "label": "杏眼",
+       "zh": "杏眼",
+       "en": "apricot eyes"
+      },
+      {
+       "label": "下垂狗狗眼",
+       "zh": "下垂狗狗眼",
+       "en": "droopy puppy eyes"
+      },
+      {
+       "label": "狭长凤眼",
+       "zh": "狭长凤眼",
+       "en": "narrow elongated phoenix eyes"
+      }
+     ]
+    },
+    {
+     "id": "skin",
+     "name": "皮肤",
+     "options": [
+      {
+       "label": "白皙水光肌",
+       "zh": "白皙水光肌",
+       "en": "fair luminous dewy skin"
+      },
+      {
+       "label": "冷白皮",
+       "zh": "冷白皮",
+       "en": "cool-toned fair skin"
+      },
+      {
+       "label": "暖黄健康肤",
+       "zh": "暖黄健康肤",
+       "en": "warm healthy skin tone"
+      },
+      {
+       "label": "小麦色",
+       "zh": "小麦色",
+       "en": "wheat-toned skin"
+      },
+      {
+       "label": "瓷白细腻",
+       "zh": "瓷白细腻",
+       "en": "porcelain-white delicate skin"
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "name": "表情神态",
+     "options": [
+      {
+       "label": "浅笑直视镜头",
+       "zh": "浅笑直视镜头",
+       "en": "soft smile looking at camera"
+      },
+      {
+       "label": "清冷无表情",
+       "zh": "清冷无表情",
+       "en": "cool expressionless gaze"
+      },
+      {
+       "label": "甜美大笑",
+       "zh": "甜美大笑",
+       "en": "sweet bright laughter"
+      },
+      {
+       "label": "回眸一笑",
+       "zh": "回眸一笑",
+       "en": "looking back with a smile"
+      },
+      {
+       "label": "垂眸沉思",
+       "zh": "垂眸沉思",
+       "en": "eyes lowered in thought"
+      },
+      {
+       "label": "自信挑眉",
+       "zh": "自信挑眉",
+       "en": "confident raised eyebrow"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "makeup",
+   "name": "妆容",
+   "hint": "整体妆感与眼唇眉",
+   "groups": [
+    {
+     "id": "makeupStyle",
+     "name": "整体妆感",
+     "options": [
+      {
+       "label": "清透裸妆",
+       "zh": "清透裸妆",
+       "en": "clean no-makeup makeup look"
+      },
+      {
+       "label": "淡雅日常妆",
+       "zh": "淡雅日常妆",
+       "en": "light everyday makeup"
+      },
+      {
+       "label": "精致全妆",
+       "zh": "精致全妆",
+       "en": "refined full makeup"
+      },
+      {
+       "label": "复古红唇妆",
+       "zh": "复古红唇妆",
+       "en": "retro red-lip makeup"
+      },
+      {
+       "label": "国风花钿妆",
+       "zh": "国风花钿妆",
+       "en": "Chinese huadian forehead makeup"
+      },
+      {
+       "label": "哥特暗黑妆",
+       "zh": "哥特暗黑妆",
+       "en": "dark gothic makeup"
+      },
+      {
+       "label": "舞台妆",
+       "zh": "舞台妆",
+       "en": "stage makeup"
+      },
+      {
+       "label": "素颜感",
+       "zh": "素颜感",
+       "en": "bare-face natural look"
+      }
+     ]
+    },
+    {
+     "id": "eyeMakeup",
+     "name": "眼妆",
+     "options": [
+      {
+       "label": "自然睫毛轻翘",
+       "zh": "自然睫毛轻翘",
+       "en": "naturally curled lashes"
+      },
+      {
+       "label": "卧蚕提亮",
+       "zh": "卧蚕提亮",
+       "en": "highlighted aegyo-sal"
+      },
+      {
+       "label": "大地色眼影",
+       "zh": "大地色眼影",
+       "en": "earth-tone eyeshadow"
+      },
+      {
+       "label": "粉色眼影",
+       "zh": "粉色眼影",
+       "en": "pink eyeshadow"
+      },
+      {
+       "label": "上扬眼线",
+       "zh": "上扬眼线",
+       "en": "winged eyeliner"
+      },
+      {
+       "label": "烟熏眼妆",
+       "zh": "烟熏眼妆",
+       "en": "smoky eye makeup"
+      }
+     ]
+    },
+    {
+     "id": "lipMakeup",
+     "name": "唇妆",
+     "options": [
+      {
+       "label": "淡粉水润唇",
+       "zh": "淡粉水润唇",
+       "en": "light pink glossy lips"
+      },
+      {
+       "label": "裸色唇",
+       "zh": "裸色唇",
+       "en": "nude lips"
+      },
+      {
+       "label": "正红唇",
+       "zh": "正红唇",
+       "en": "classic red lips"
+      },
+      {
+       "label": "豆沙色唇",
+       "zh": "豆沙色唇",
+       "en": "bean-paste mauve lips"
+      },
+      {
+       "label": "橘调唇",
+       "zh": "橘调唇",
+       "en": "orange-toned lips"
+      },
+      {
+       "label": "梅子色唇",
+       "zh": "梅子色唇",
+       "en": "plum-colored lips"
+      }
+     ]
+    },
+    {
+     "id": "browBlush",
+     "name": "眉形腮红",
+     "options": [
+      {
+       "label": "自然眉+淡粉腮红",
+       "zh": "自然眉+淡粉腮红",
+       "en": "natural brows with light pink blush"
+      },
+      {
+       "label": "晒伤腮红",
+       "zh": "晒伤腮红",
+       "en": "sun-kissed blush"
+      },
+      {
+       "label": "柳叶眉",
+       "zh": "柳叶眉",
+       "en": "willow-leaf brows"
+      },
+      {
+       "label": "野生眉",
+       "zh": "野生眉",
+       "en": "wild natural brows"
+      },
+      {
+       "label": "弯月眉",
+       "zh": "弯月眉",
+       "en": "crescent brows"
+      },
+      {
+       "label": "一字眉",
+       "zh": "一字眉",
+       "en": "straight brows"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "name": "身材",
+   "hint": "体型与线条细节",
+   "groups": [
+    {
+     "id": "figure",
+     "name": "体型",
+     "options": [
+      {
+       "label": "纤细匀称",
+       "zh": "纤细匀称",
+       "en": "slim and well-proportioned figure"
+      },
+      {
+       "label": "高挑修长",
+       "zh": "高挑修长",
+       "en": "tall slender figure"
+      },
+      {
+       "label": "娇小玲珑",
+       "zh": "娇小玲珑",
+       "en": "petite delicate figure"
+      },
+      {
+       "label": "健康运动型",
+       "zh": "健康运动型",
+       "en": "healthy athletic figure"
+      },
+      {
+       "label": "丰腴匀称",
+       "zh": "丰腴匀称",
+       "en": "full yet balanced figure"
+      },
+      {
+       "label": "骨感清瘦",
+       "zh": "骨感清瘦",
+       "en": "slender bony figure"
+      }
+     ]
+    },
+    {
+     "id": "lines",
+     "name": "线条细节",
+     "options": [
+      {
+       "label": "修长双腿",
+       "zh": "修长双腿",
+       "en": "long slender legs"
+      },
+      {
+       "label": "精致锁骨",
+       "zh": "精致锁骨",
+       "en": "delicate collarbones"
+      },
+      {
+       "label": "平直肩线",
+       "zh": "平直肩线",
+       "en": "straight shoulder line"
+      },
+      {
+       "label": "纤细腰身",
+       "zh": "纤细腰身",
+       "en": "slim waist"
+      },
+      {
+       "label": "天鹅颈",
+       "zh": "天鹅颈",
+       "en": "swan-like neck"
+      },
+      {
+       "label": "优美肩颈线",
+       "zh": "优美肩颈线",
+       "en": "elegant neck and shoulder line"
+      }
+     ],
+     "multi": true
+    }
+   ]
+  },
+  {
+   "id": "decor",
+   "name": "装饰",
+   "hint": "发型、发色与配饰",
+   "groups": [
+    {
+     "id": "hairStyle",
+     "name": "发型",
+     "options": [
+      {
+       "label": "黑长直披肩",
+       "zh": "黑长直披肩",
+       "en": "long straight black hair over shoulders"
+      },
+      {
+       "label": "大波浪卷发",
+       "zh": "大波浪卷发",
+       "en": "big wavy curly hair"
+      },
+      {
+       "label": "高马尾",
+       "zh": "高马尾",
+       "en": "high ponytail"
+      },
+      {
+       "label": "低马尾",
+       "zh": "低马尾",
+       "en": "low ponytail"
+      },
+      {
+       "label": "丸子头",
+       "zh": "丸子头",
+       "en": "bun hairstyle"
+      },
+      {
+       "label": "双麻花辫",
+       "zh": "双麻花辫",
+       "en": "twin braids"
+      },
+      {
+       "label": "公主切",
+       "zh": "公主切",
+       "en": "hime cut hairstyle"
+      },
+      {
+       "label": "齐肩短发",
+       "zh": "齐肩短发",
+       "en": "shoulder-length short hair"
+      },
+      {
+       "label": "盘发发髻",
+       "zh": "盘发发髻",
+       "en": "updo bun hairstyle"
+      },
+      {
+       "label": "半扎发",
+       "zh": "半扎发",
+       "en": "half-up hairstyle"
+      }
+     ]
+    },
+    {
+     "id": "hairColor",
+     "name": "发色",
+     "options": [
+      {
+       "label": "乌黑",
+       "zh": "乌黑",
+       "en": "jet black hair"
+      },
+      {
+       "label": "深棕",
+       "zh": "深棕",
+       "en": "dark brown hair"
+      },
+      {
+       "label": "栗色",
+       "zh": "栗色",
+       "en": "chestnut hair"
+      },
+      {
+       "label": "亚麻金",
+       "zh": "亚麻金",
+       "en": "flaxen blonde hair"
+      },
+      {
+       "label": "酒红",
+       "zh": "酒红",
+       "en": "wine red hair"
+      },
+      {
+       "label": "雾蓝灰",
+       "zh": "雾蓝灰",
+       "en": "misty blue-grey hair"
+      },
+      {
+       "label": "奶奶灰",
+       "zh": "奶奶灰",
+       "en": "silver grey hair"
+      },
+      {
+       "label": "樱花粉",
+       "zh": "樱花粉",
+       "en": "sakura pink hair"
+      }
+     ]
+    },
+    {
+     "id": "jewelry",
+     "name": "首饰",
+     "options": [
+      {
+       "label": "细链项链",
+       "zh": "细链项链",
+       "en": "thin chain necklace"
+      },
+      {
+       "label": "小巧耳钉",
+       "zh": "小巧耳钉",
+       "en": "small stud earrings"
+      },
+      {
+       "label": "珍珠耳环",
+       "zh": "珍珠耳环",
+       "en": "pearl earrings"
+      },
+      {
+       "label": "流苏耳坠",
+       "zh": "流苏耳坠",
+       "en": "tassel earrings"
+      },
+      {
+       "label": "精致手链",
+       "zh": "精致手链",
+       "en": "delicate bracelet"
+      },
+      {
+       "label": "发簪步摇",
+       "zh": "发簪步摇",
+       "en": "hairpin with dangling ornaments"
+      },
+      {
+       "label": "锁骨链",
+       "zh": "锁骨链",
+       "en": "clavicle necklace"
+      },
+      {
+       "label": "戒指",
+       "zh": "戒指",
+       "en": "ring"
+      }
+     ],
+     "multi": true
+    },
+    {
+     "id": "extras",
+     "name": "其他点缀",
+     "options": [
+      {
+       "label": "淡粉美甲",
+       "zh": "淡粉美甲",
+       "en": "light pink manicure"
+      },
+      {
+       "label": "脚踝细链",
+       "zh": "脚踝细链",
+       "en": "thin ankle chain"
+      },
+      {
+       "label": "丝巾",
+       "zh": "丝巾",
+       "en": "silk scarf"
+      },
+      {
+       "label": "蝴蝶结发带",
+       "zh": "蝴蝶结发带",
+       "en": "bow hair ribbon"
+      },
+      {
+       "label": "墨镜",
+       "zh": "墨镜",
+       "en": "sunglasses"
+      },
+      {
+       "label": "手提小包",
+       "zh": "手提小包",
+       "en": "small handbag"
+      }
+     ],
+     "multi": true
+    }
+   ]
+  },
+  {
+   "id": "action",
+   "name": "动作",
+   "hint": "站姿、手部与动态感",
+   "groups": [
+    {
+     "id": "pose",
+     "name": "站姿范式",
+     "options": [
+      {
+       "label": "标准采集站姿",
+       "zh": "标准采集站姿",
+       "en": "standard reference standing pose, feet together facing camera"
+      },
+      {
+       "label": "自然挺拔站姿",
+       "zh": "自然挺拔站姿",
+       "en": "natural upright standing pose"
+      },
+      {
+       "label": "重心落一条腿",
+       "zh": "重心落一条腿",
+       "en": "weight shifted to one leg"
+      },
+      {
+       "label": "倚靠姿态",
+       "zh": "倚靠姿态",
+       "en": "leaning pose"
+      },
+      {
+       "label": "侧身站立",
+       "zh": "侧身站立",
+       "en": "standing in profile"
+      },
+      {
+       "label": "回眸站姿",
+       "zh": "回眸站姿",
+       "en": "standing looking back over shoulder"
+      },
+      {
+       "label": "行走抓拍",
+       "zh": "行走抓拍",
+       "en": "candid walking pose"
+      },
+      {
+       "label": "优雅坐姿",
+       "zh": "优雅坐姿",
+       "en": "elegant sitting pose"
+      }
+     ]
+    },
+    {
+     "id": "hands",
+     "name": "手部动作",
+     "options": [
+      {
+       "label": "双手自然下垂",
+       "zh": "双手自然下垂",
+       "en": "arms relaxed at sides"
+      },
+      {
+       "label": "一手撩发",
+       "zh": "一手撩发",
+       "en": "one hand brushing her hair"
+      },
+      {
+       "label": "双手交叠身前",
+       "zh": "双手交叠身前",
+       "en": "hands folded in front"
+      },
+      {
+       "label": "一手叉腰",
+       "zh": "一手叉腰",
+       "en": "one hand on hip"
+      },
+      {
+       "label": "手持团扇",
+       "zh": "手持团扇",
+       "en": "holding a round silk fan"
+      },
+      {
+       "label": "手持书卷",
+       "zh": "手持书卷",
+       "en": "holding a book scroll"
+      },
+      {
+       "label": "双手捧花",
+       "zh": "双手捧花",
+       "en": "holding flowers with both hands"
+      },
+      {
+       "label": "轻提裙摆",
+       "zh": "轻提裙摆",
+       "en": "gently lifting her skirt hem"
+      }
+     ]
+    },
+    {
+     "id": "motion",
+     "name": "动态感",
+     "options": [
+      {
+       "label": "静止端庄",
+       "zh": "静止端庄",
+       "en": "still and poised"
+      },
+      {
+       "label": "裙摆微扬",
+       "zh": "裙摆微扬",
+       "en": "skirt hem fluttering slightly"
+      },
+      {
+       "label": "发丝飘动",
+       "zh": "发丝飘动",
+       "en": "hair strands floating in breeze"
+      },
+      {
+       "label": "衣袂翻飞",
+       "zh": "衣袂翻飞",
+       "en": "flowing sleeves in the wind"
+      },
+      {
+       "label": "转身瞬间",
+       "zh": "转身瞬间",
+       "en": "captured mid-turn"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clothes",
+   "name": "服装",
+   "hint": "整套与上下装互斥",
+   "groups": [
+    {
+     "id": "outfit",
+     "name": "整套风格",
+     "options": [
+      {
+       "label": "唐风齐胸襦裙",
+       "zh": "唐风齐胸襦裙",
+       "en": "Tang dynasty chest-high ruqun dress"
+      },
+      {
+       "label": "宋制褙子百迭裙",
+       "zh": "宋制褙子百迭裙",
+       "en": "Song dynasty beizi top with pleated skirt"
+      },
+      {
+       "label": "魏晋大袖长衫",
+       "zh": "魏晋大袖长衫",
+       "en": "Wei-Jin wide-sleeve robe"
+      },
+      {
+       "label": "明制马面裙",
+       "zh": "明制马面裙",
+       "en": "Ming dynasty mamian skirt outfit"
+      },
+      {
+       "label": "旗袍",
+       "zh": "旗袍",
+       "en": "cheongsam dress"
+      },
+      {
+       "label": "仙侠白衣",
+       "zh": "仙侠白衣",
+       "en": "white xianxia robe"
+      },
+      {
+       "label": "和服",
+       "zh": "和服",
+       "en": "kimono"
+      },
+      {
+       "label": "韩服",
+       "zh": "韩服",
+       "en": "hanbok"
+      },
+      {
+       "label": "法式连衣裙",
+       "zh": "法式连衣裙",
+       "en": "French-style dress"
+      },
+      {
+       "label": "港风衬衫牛仔裤",
+       "zh": "港风衬衫牛仔裤",
+       "en": "retro Hong Kong shirt and jeans"
+      },
+      {
+       "label": "学院风制服",
+       "zh": "学院风制服",
+       "en": "academy-style uniform"
+      },
+      {
+       "label": "哥特长裙",
+       "zh": "哥特长裙",
+       "en": "gothic long dress"
+      },
+      {
+       "label": "赛博机能风衣",
+       "zh": "赛博机能风衣",
+       "en": "cyberpunk techwear trench coat"
+      },
+      {
+       "label": "芭蕾舞裙",
+       "zh": "芭蕾舞裙",
+       "en": "ballet tutu dress"
+      },
+      {
+       "label": "晚礼服",
+       "zh": "晚礼服",
+       "en": "evening gown"
+      },
+      {
+       "label": "森系长裙",
+       "zh": "森系长裙",
+       "en": "forest-style long dress"
+      }
+     ],
+     "exclusiveWith": [
+      "top",
+      "bottom"
+     ]
+    },
+    {
+     "id": "top",
+     "name": "上装",
+     "options": [
+      {
+       "label": "白衬衫",
+       "zh": "白衬衫",
+       "en": "white shirt"
+      },
+      {
+       "label": "针织开衫",
+       "zh": "针织开衫",
+       "en": "knit cardigan"
+      },
+      {
+       "label": "西装外套",
+       "zh": "西装外套",
+       "en": "blazer"
+      },
+      {
+       "label": "吊带上衣",
+       "zh": "吊带上衣",
+       "en": "camisole top"
+      },
+      {
+       "label": "T恤",
+       "zh": "T恤",
+       "en": "t-shirt"
+      },
+      {
+       "label": "毛衣",
+       "zh": "毛衣",
+       "en": "sweater"
+      },
+      {
+       "label": "皮夹克",
+       "zh": "皮夹克",
+       "en": "leather jacket"
+      },
+      {
+       "label": "牛仔外套",
+       "zh": "牛仔外套",
+       "en": "denim jacket"
+      },
+      {
+       "label": "雪纺衫",
+       "zh": "雪纺衫",
+       "en": "chiffon blouse"
+      },
+      {
+       "label": "西装马甲",
+       "zh": "西装马甲",
+       "en": "suit vest"
+      }
+     ],
+     "exclusiveWith": [
+      "outfit"
+     ]
+    },
+    {
+     "id": "bottom",
+     "name": "下装",
+     "options": [
+      {
+       "label": "高腰阔腿裤",
+       "zh": "高腰阔腿裤",
+       "en": "high-waist wide-leg trousers"
+      },
+      {
+       "label": "牛仔裤",
+       "zh": "牛仔裤",
+       "en": "jeans"
+      },
+      {
+       "label": "A字半身裙",
+       "zh": "A字半身裙",
+       "en": "A-line skirt"
+      },
+      {
+       "label": "百褶裙",
+       "zh": "百褶裙",
+       "en": "pleated skirt"
+      },
+      {
+       "label": "长裙",
+       "zh": "长裙",
+       "en": "long skirt"
+      },
+      {
+       "label": "短裙",
+       "zh": "短裙",
+       "en": "short skirt"
+      },
+      {
+       "label": "西装裤",
+       "zh": "西装裤",
+       "en": "tailored trousers"
+      },
+      {
+       "label": "工装裤",
+       "zh": "工装裤",
+       "en": "cargo trousers"
+      }
+     ],
+     "exclusiveWith": [
+      "outfit"
+     ]
+    },
+    {
+     "id": "shoes",
+     "name": "鞋履",
+     "options": [
+      {
+       "label": "云头锦履",
+       "zh": "云头锦履",
+       "en": "embroidered cloud-toe traditional shoes"
+      },
+      {
+       "label": "绣花鞋",
+       "zh": "绣花鞋",
+       "en": "embroidered cloth shoes"
+      },
+      {
+       "label": "尖头细跟高跟鞋",
+       "zh": "尖头细跟高跟鞋",
+       "en": "pointed stiletto heels"
+      },
+      {
+       "label": "方头短靴",
+       "zh": "方头短靴",
+       "en": "square-toe ankle boots"
+      },
+      {
+       "label": "乐福鞋",
+       "zh": "乐福鞋",
+       "en": "loafers"
+      },
+      {
+       "label": "帆布鞋",
+       "zh": "帆布鞋",
+       "en": "canvas shoes"
+      },
+      {
+       "label": "运动鞋",
+       "zh": "运动鞋",
+       "en": "sneakers"
+      },
+      {
+       "label": "绑带凉鞋",
+       "zh": "绑带凉鞋",
+       "en": "strappy sandals"
+      },
+      {
+       "label": "长靴",
+       "zh": "长靴",
+       "en": "knee-high boots"
+      },
+      {
+       "label": "玛丽珍鞋",
+       "zh": "玛丽珍鞋",
+       "en": "Mary Jane shoes"
+      },
+      {
+       "label": "厚底机能靴",
+       "zh": "厚底机能靴",
+       "en": "chunky techwear boots"
+      },
+      {
+       "label": "木屐",
+       "zh": "木屐",
+       "en": "wooden geta clogs"
+      }
+     ]
+    },
+    {
+     "id": "fabric",
+     "name": "配色材质",
+     "options": [
+      {
+       "label": "月白真丝",
+       "zh": "月白真丝",
+       "en": "moon-white silk"
+      },
+      {
+       "label": "胭脂红织锦",
+       "zh": "胭脂红织锦",
+       "en": "rouge-red brocade"
+      },
+      {
+       "label": "墨绿缎面",
+       "zh": "墨绿缎面",
+       "en": "dark green satin"
+      },
+      {
+       "label": "奶白针织",
+       "zh": "奶白针织",
+       "en": "cream knit"
+      },
+      {
+       "label": "黑色皮革",
+       "zh": "黑色皮革",
+       "en": "black leather"
+      },
+      {
+       "label": "牛仔蓝",
+       "zh": "牛仔蓝",
+       "en": "denim blue"
+      },
+      {
+       "label": "天青雪纺",
+       "zh": "天青雪纺",
+       "en": "sky-blue chiffon"
+      },
+      {
+       "label": "勃艮第丝绒",
+       "zh": "勃艮第丝绒",
+       "en": "burgundy velvet"
+      }
+     ],
+     "multi": true
+    }
+   ]
+  },
+  {
+   "id": "scene",
+   "name": "环境",
+   "hint": "整套场景与地点互斥",
+   "groups": [
+    {
+     "id": "sceneSet",
+     "name": "整套场景",
+     "options": [
+      {
+       "label": "大唐牡丹园",
+       "zh": "大唐牡丹园",
+       "en": "Tang dynasty peony garden"
+      },
+      {
+       "label": "竹林晨雾",
+       "zh": "竹林晨雾",
+       "en": "bamboo forest in morning mist"
+      },
+      {
+       "label": "西湖苏堤",
+       "zh": "西湖苏堤",
+       "en": "West Lake Su Causeway"
+      },
+      {
+       "label": "月夜欧式露台",
+       "zh": "月夜欧式露台",
+       "en": "European terrace under moonlight"
+      },
+      {
+       "label": "哥特古堡",
+       "zh": "哥特古堡",
+       "en": "gothic castle"
+      },
+      {
+       "label": "敦煌鸣沙山",
+       "zh": "敦煌鸣沙山",
+       "en": "Dunhuang singing sand dunes"
+      },
+      {
+       "label": "童话森林",
+       "zh": "童话森林",
+       "en": "fairytale forest"
+      },
+      {
+       "label": "雨夜霓虹街区",
+       "zh": "雨夜霓虹街区",
+       "en": "rainy neon street at night"
+      },
+      {
+       "label": "日式庭院",
+       "zh": "日式庭院",
+       "en": "Japanese garden"
+      },
+      {
+       "label": "老上海街头",
+       "zh": "老上海街头",
+       "en": "old Shanghai street"
+      },
+      {
+       "label": "巴黎街头咖啡馆",
+       "zh": "巴黎街头咖啡馆",
+       "en": "Paris street cafe"
+      },
+      {
+       "label": "纯白画廊",
+       "zh": "纯白画廊",
+       "en": "pure white gallery"
+      },
+      {
+       "label": "海边落日",
+       "zh": "海边落日",
+       "en": "seaside at sunset"
+      },
+      {
+       "label": "雪山湖畔",
+       "zh": "雪山湖畔",
+       "en": "alpine lake shore"
+      },
+      {
+       "label": "古镇石板路",
+       "zh": "古镇石板路",
+       "en": "ancient town stone-paved road"
+      },
+      {
+       "label": "樱花树下",
+       "zh": "樱花树下",
+       "en": "under cherry blossom trees"
+      }
+     ],
+     "exclusiveWith": [
+      "place"
+     ]
+    },
+    {
+     "id": "place",
+     "name": "地点",
+     "options": [
+      {
+       "label": "中式庭院",
+       "zh": "中式庭院",
+       "en": "Chinese courtyard"
+      },
+      {
+       "label": "花园",
+       "zh": "花园",
+       "en": "garden"
+      },
+      {
+       "label": "图书馆",
+       "zh": "图书馆",
+       "en": "library"
+      },
+      {
+       "label": "咖啡馆",
+       "zh": "咖啡馆",
+       "en": "cafe"
+      },
+      {
+       "label": "美术馆",
+       "zh": "美术馆",
+       "en": "art museum"
+      },
+      {
+       "label": "天台",
+       "zh": "天台",
+       "en": "rooftop"
+      },
+      {
+       "label": "海边",
+       "zh": "海边",
+       "en": "seaside"
+      },
+      {
+       "label": "山林",
+       "zh": "山林",
+       "en": "mountain forest"
+      },
+      {
+       "label": "古镇街道",
+       "zh": "古镇街道",
+       "en": "ancient town street"
+      },
+      {
+       "label": "宫殿回廊",
+       "zh": "宫殿回廊",
+       "en": "palace corridor"
+      }
+     ],
+     "exclusiveWith": [
+      "sceneSet"
+     ]
+    },
+    {
+     "id": "atmosphere",
+     "name": "氛围光效",
+     "options": [
+      {
+       "label": "前景花枝画框",
+       "zh": "前景花枝画框",
+       "en": "foreground flowering branches framing the shot"
+      },
+      {
+       "label": "丁达尔光束",
+       "zh": "丁达尔光束",
+       "en": "Tyndall light beams"
+      },
+      {
+       "label": "落花纷飞",
+       "zh": "落花纷飞",
+       "en": "falling petals in the air"
+      },
+      {
+       "label": "金色光粒子",
+       "zh": "金色光粒子",
+       "en": "golden light particles"
+      },
+      {
+       "label": "水面波光",
+       "zh": "水面波光",
+       "en": "sparkling water reflections"
+      },
+      {
+       "label": "薄雾缭绕",
+       "zh": "薄雾缭绕",
+       "en": "thin mist drifting"
+      },
+      {
+       "label": "霓虹倒影",
+       "zh": "霓虹倒影",
+       "en": "neon reflections"
+      },
+      {
+       "label": "雪花飘落",
+       "zh": "雪花飘落",
+       "en": "falling snowflakes"
+      }
+     ],
+     "multi": true
+    },
+    {
+     "id": "palette",
+     "name": "整体配色",
+     "options": [
+      {
+       "label": "牡丹粉+汉白玉白+琉璃金",
+       "zh": "牡丹粉+汉白玉白+琉璃金",
+       "en": "peony pink, white marble and glazed gold palette"
+      },
+      {
+       "label": "天青+雪白+水绿",
+       "zh": "天青+雪白+水绿",
+       "en": "sky blue, snow white and water green palette"
+      },
+      {
+       "label": "翠竹绿+晨雾白+光束金",
+       "zh": "翠竹绿+晨雾白+光束金",
+       "en": "bamboo green, mist white and light-beam gold palette"
+      },
+      {
+       "label": "深夜蓝+银+火光橙",
+       "zh": "深夜蓝+银+火光橙",
+       "en": "midnight blue, silver and firelight orange palette"
+      },
+      {
+       "label": "霓虹品红+电光青+深空黑",
+       "zh": "霓虹品红+电光青+深空黑",
+       "en": "neon magenta, electric cyan and deep black palette"
+      },
+      {
+       "label": "奶油白+浅粉+浅金",
+       "zh": "奶油白+浅粉+浅金",
+       "en": "cream white, light pink and pale gold palette"
+      },
+      {
+       "label": "墨绿+米白+焦糖棕",
+       "zh": "墨绿+米白+焦糖棕",
+       "en": "dark green, rice white and caramel brown palette"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "camera",
+   "name": "摄像",
+   "hint": "光线、镜头与画质",
+   "groups": [
+    {
+     "id": "light",
+     "name": "光线",
+     "options": [
+      {
+       "label": "午后柔光",
+       "zh": "午后柔光",
+       "en": "soft afternoon light"
+      },
+      {
+       "label": "黄金时刻逆光",
+       "zh": "黄金时刻逆光",
+       "en": "golden hour backlight"
+      },
+      {
+       "label": "月光柔光",
+       "zh": "月光柔光",
+       "en": "soft moonlight"
+      },
+      {
+       "label": "影棚柔光箱",
+       "zh": "影棚柔光箱",
+       "en": "studio softbox lighting"
+      },
+      {
+       "label": "窗边自然光",
+       "zh": "窗边自然光",
+       "en": "window daylight"
+      },
+      {
+       "label": "霓虹夜光",
+       "zh": "霓虹夜光",
+       "en": "neon night light"
+      },
+      {
+       "label": "烛光暖光",
+       "zh": "烛光暖光",
+       "en": "warm candlelight"
+      },
+      {
+       "label": "阴天漫射光",
+       "zh": "阴天漫射光",
+       "en": "overcast diffused light"
+      }
+     ]
+    },
+    {
+     "id": "lens",
+     "name": "镜头机位",
+     "options": [
+      {
+       "label": "85mm人像镜头",
+       "zh": "85mm人像镜头",
+       "en": "85mm portrait lens"
+      },
+      {
+       "label": "135mm长焦",
+       "zh": "135mm长焦",
+       "en": "135mm telephoto lens"
+      },
+      {
+       "label": "50mm标准镜头",
+       "zh": "50mm标准镜头",
+       "en": "50mm standard lens"
+      },
+      {
+       "label": "低角度仰拍",
+       "zh": "低角度仰拍",
+       "en": "low angle shot"
+      },
+      {
+       "label": "平视机位",
+       "zh": "平视机位",
+       "en": "eye-level camera"
+      },
+      {
+       "label": "浅景深虚化背景",
+       "zh": "浅景深虚化背景",
+       "en": "shallow depth of field, blurred background"
+      }
+     ]
+    },
+    {
+     "id": "quality",
+     "name": "画质风格",
+     "options": [
+      {
+       "label": "8K大片质感",
+       "zh": "8K大片质感",
+       "en": "8K cinematic quality"
+      },
+      {
+       "label": "电影感色调",
+       "zh": "电影感色调",
+       "en": "cinematic color grading"
+      },
+      {
+       "label": "胶片颗粒感",
+       "zh": "胶片颗粒感",
+       "en": "film grain texture"
+      },
+      {
+       "label": "清新日系色调",
+       "zh": "清新日系色调",
+       "en": "fresh Japanese color tone"
+      },
+      {
+       "label": "高级杂志感",
+       "zh": "高级杂志感",
+       "en": "high-end magazine look"
+      },
+      {
+       "label": "写实照片质感",
+       "zh": "写实照片质感",
+       "en": "photorealistic texture"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "name": "唐风盛世",
+   "picks": {
+    "person": {
+     "persona": [
+      "宫廷贵女"
+     ],
+     "temperament": [
+      "明艳动人"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "唐风齐胸襦裙"
+     ],
+     "shoes": [
+      "云头锦履"
+     ],
+     "fabric": [
+      "胭脂红织锦"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "大唐牡丹园"
+     ],
+     "palette": [
+      "牡丹粉+汉白玉白+琉璃金"
+     ]
+    },
+    "camera": {
+     "light": [
+      "午后柔光"
+     ]
+    }
+   }
+  },
+  {
+   "name": "宋制清雅",
+   "picks": {
+    "person": {
+     "persona": [
+      "温婉江南女子"
+     ],
+     "temperament": [
+      "文艺安静"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "宋制褙子百迭裙"
+     ],
+     "shoes": [
+      "绣花鞋"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "西湖苏堤"
+     ],
+     "palette": [
+      "天青+雪白+水绿"
+     ]
+    },
+    "camera": {
+     "light": [
+      "窗边自然光"
+     ]
+    }
+   }
+  },
+  {
+   "name": "魏晋风骨",
+   "picks": {
+    "person": {
+     "persona": [
+      "清冷仙侠女修"
+     ],
+     "temperament": [
+      "清冷疏离"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "魏晋大袖长衫"
+     ],
+     "shoes": [
+      "云头锦履"
+     ],
+     "fabric": [
+      "月白真丝"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "竹林晨雾"
+     ],
+     "atmosphere": [
+      "丁达尔光束"
+     ]
+    },
+    "camera": {
+     "light": [
+      "午后柔光"
+     ]
+    }
+   }
+  },
+  {
+   "name": "当代都市",
+   "picks": {
+    "person": {
+     "persona": [
+      "都市时尚女性"
+     ],
+     "temperament": [
+      "英气飒爽"
+     ]
+    },
+    "clothes": {
+     "top": [
+      "西装外套"
+     ],
+     "bottom": [
+      "高腰阔腿裤"
+     ],
+     "shoes": [
+      "尖头细跟高跟鞋"
+     ]
+    },
+    "scene": {
+     "place": [
+      "美术馆"
+     ]
+    },
+    "camera": {
+     "light": [
+      "影棚柔光箱"
+     ],
+     "quality": [
+      "高级杂志感"
+     ]
+    }
+   }
+  },
+  {
+   "name": "暗黑哥特",
+   "picks": {
+    "person": {
+     "temperament": [
+      "高贵冷艳"
+     ]
+    },
+    "makeup": {
+     "makeupStyle": [
+      "哥特暗黑妆"
+     ],
+     "lipMakeup": [
+      "梅子色唇"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "哥特长裙"
+     ],
+     "shoes": [
+      "方头短靴"
+     ],
+     "fabric": [
+      "勃艮第丝绒"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "哥特古堡"
+     ]
+    },
+    "camera": {
+     "light": [
+      "烛光暖光"
+     ]
+    }
+   }
+  },
+  {
+   "name": "敦煌西域",
+   "picks": {
+    "person": {
+     "temperament": [
+      "明艳动人"
+     ]
+    },
+    "makeup": {
+     "makeupStyle": [
+      "国风花钿妆"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "唐风齐胸襦裙"
+     ],
+     "shoes": [
+      "绣花鞋"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "敦煌鸣沙山"
+     ],
+     "palette": [
+      "牡丹粉+汉白玉白+琉璃金"
+     ]
+    },
+    "camera": {
+     "light": [
+      "黄金时刻逆光"
+     ]
+    }
+   }
+  },
+  {
+   "name": "童话森林",
+   "picks": {
+    "person": {
+     "persona": [
+      "森系文艺少女"
+     ],
+     "temperament": [
+      "温柔甜美"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "森系长裙"
+     ],
+     "shoes": [
+      "玛丽珍鞋"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "童话森林"
+     ],
+     "atmosphere": [
+      "金色光粒子"
+     ],
+     "palette": [
+      "奶油白+浅粉+浅金"
+     ]
+    },
+    "camera": {
+     "light": [
+      "午后柔光"
+     ]
+    }
+   }
+  },
+  {
+   "name": "赛博霓虹",
+   "picks": {
+    "person": {
+     "persona": [
+      "赛博机能少女"
+     ],
+     "temperament": [
+      "英气飒爽"
+     ]
+    },
+    "decor": {
+     "hairColor": [
+      "雾蓝灰"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "赛博机能风衣"
+     ],
+     "shoes": [
+      "厚底机能靴"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "雨夜霓虹街区"
+     ],
+     "palette": [
+      "霓虹品红+电光青+深空黑"
+     ]
+    },
+    "camera": {
+     "light": [
+      "霓虹夜光"
+     ]
+    }
+   }
+  },
+  {
+   "name": "日式和风",
+   "picks": {
+    "person": {
+     "temperament": [
+      "文艺安静"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "和服"
+     ],
+     "shoes": [
+      "木屐"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "日式庭院"
+     ]
+    },
+    "camera": {
+     "light": [
+      "阴天漫射光"
+     ],
+     "quality": [
+      "清新日系色调"
+     ]
+    }
+   }
+  },
+  {
+   "name": "复古港风",
+   "picks": {
+    "person": {
+     "persona": [
+      "港风明艳佳人"
+     ],
+     "temperament": [
+      "明艳动人"
+     ]
+    },
+    "makeup": {
+     "makeupStyle": [
+      "复古红唇妆"
+     ],
+     "lipMakeup": [
+      "正红唇"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "港风衬衫牛仔裤"
+     ],
+     "shoes": [
+      "尖头细跟高跟鞋"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "老上海街头"
+     ]
+    },
+    "camera": {
+     "quality": [
+      "胶片颗粒感"
+     ]
+    }
+   }
+  },
+  {
+   "name": "法式优雅",
+   "picks": {
+    "person": {
+     "persona": [
+      "法式优雅女性"
+     ],
+     "temperament": [
+      "慵懒随性"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "法式连衣裙"
+     ],
+     "shoes": [
+      "玛丽珍鞋"
+     ]
+    },
+    "scene": {
+     "sceneSet": [
+      "巴黎街头咖啡馆"
+     ]
+    },
+    "camera": {
+     "light": [
+      "黄金时刻逆光"
+     ]
+    }
+   }
+  },
+  {
+   "name": "英伦学院",
+   "picks": {
+    "person": {
+     "persona": [
+      "英伦学院女生"
+     ],
+     "temperament": [
+      "文艺安静"
+     ]
+    },
+    "clothes": {
+     "outfit": [
+      "学院风制服"
+     ],
+     "shoes": [
+      "乐福鞋"
+     ]
+    },
+    "scene": {
+     "place": [
+      "图书馆"
+     ],
+     "palette": [
+      "墨绿+米白+焦糖棕"
+     ]
+    },
+    "camera": {
+     "light": [
+      "窗边自然光"
+     ]
+    }
+   }
+  }
+ ]
+}
